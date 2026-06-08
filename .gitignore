@@ -1,1 +1,14 @@
 .DS_Store
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+node_modules/
+dist/
+build/
+outputs/
+private/
+secrets/
+*.key
+*.pem
