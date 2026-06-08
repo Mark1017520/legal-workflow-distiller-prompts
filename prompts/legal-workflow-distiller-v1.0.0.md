@@ -1,4 +1,4 @@
-# Codex Legal Workflow Distiller v2.1
+# Codex Legal Workflow Distiller v1.0.0
 
 # Codex 法律工作流蒸馏提示词
 

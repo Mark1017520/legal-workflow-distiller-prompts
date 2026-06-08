@@ -30,7 +30,7 @@ Confirm that you are authorized to inspect the workspace or materials you plan t
 
 1. Create a working copy of the relevant workspace if needed.
 2. Remove materials that should not be included in the audit.
-3. Open `prompts/legal-workflow-distiller-v2.1.md`.
+3. Open `prompts/legal-workflow-distiller-v1.0.0.md`.
 4. Paste the prompt into your AI workspace.
 5. Keep the run in read-only audit mode for the first pass.
 6. Ask the AI to identify accessible materials, evidence limits, and existing assets before making recommendations.

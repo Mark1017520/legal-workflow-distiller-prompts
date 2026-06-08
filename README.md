@@ -19,7 +19,7 @@ This repository helps legal, compliance, and legal-operations teams:
 ```text
 .
 |-- prompts/
-|   `-- legal-workflow-distiller-v2.1.md
+|   `-- legal-workflow-distiller-v1.0.0.md
 |-- docs/
 |   |-- safety-and-confidentiality.md
 |   `-- usage.md
@@ -33,7 +33,7 @@ This repository helps legal, compliance, and legal-operations teams:
 
 ## Quick Start
 
-1. Open `prompts/legal-workflow-distiller-v2.1.md`.
+1. Open `prompts/legal-workflow-distiller-v1.0.0.md`.
 2. Copy the prompt into a local AI coding or document-analysis workspace.
 3. Run it against a workspace that you are authorized to inspect.
 4. Keep the first pass in read-only audit mode.
@@ -43,7 +43,11 @@ For a fuller walkthrough, see `docs/usage.md`.
 
 ## Core Prompt
 
-- `prompts/legal-workflow-distiller-v2.1.md`: a read-only audit prompt for identifying reusable legal workflow assets from a Codex workspace.
+- `prompts/legal-workflow-distiller-v1.0.0.md`: a read-only audit prompt for identifying reusable legal workflow assets from a Codex workspace.
+
+## Versioning
+
+The public prompt version is `v1.0.0`. Repository releases should use the same version line unless the project later contains multiple independent prompts.
 
 ## Example
 
